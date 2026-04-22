@@ -6,6 +6,8 @@
 	<false/>
 	<key>AutoCommandHistory</key>
 	<false/>
+	<key>ClickToSelectCommand</key>
+	<false/>
 	<key>CloseBookmarksWindowAfterOpening</key>
 	<false/>
 	<key>CopySelection</key>
@@ -1858,6 +1860,8 @@
 	<true/>
 	<key>LogTimestampsWithPlainText</key>
 	<true/>
+	<key>MinimalSplitPaneDividerProminence</key>
+	<real>0.69999998807907104</real>
 	<key>MinimalTabStyleTreatLeftInsetAsPartOfFirstTab</key>
 	<false/>
 	<key>NeverWarnAboutOverrides</key>
@@ -1974,13 +1978,13 @@
 				<key>Alpha Component</key>
 				<real>1</real>
 				<key>Blue Component</key>
-				<real>0.8666666666666667</real>
+				<real>0.91764705882352937</real>
 				<key>Color Space</key>
-				<string>sRGB</string>
+				<string>P3</string>
 				<key>Green Component</key>
-				<real>0.83137254901960789</real>
+				<real>0.61960784313725492</real>
 				<key>Red Component</key>
-				<real>0.33725490196078434</real>
+				<real>0.30588235294117649</real>
 			</dict>
 			<key>Ansi 15 Color</key>
 			<dict>
@@ -2052,13 +2056,13 @@
 				<key>Alpha Component</key>
 				<real>1</real>
 				<key>Blue Component</key>
-				<real>0.81176470588235294</real>
+				<real>0.78823529411764703</real>
 				<key>Color Space</key>
-				<string>sRGB</string>
+				<string>P3</string>
 				<key>Green Component</key>
-				<real>0.77254901960784317</real>
+				<real>0.5490196078431373</real>
 				<key>Red Component</key>
-				<real>0.22352941176470589</real>
+				<real>0.26666666666666666</real>
 			</dict>
 			<key>Ansi 7 Color</key>
 			<dict>
@@ -2140,7 +2144,7 @@
 			<key>Blur</key>
 			<true/>
 			<key>Blur Radius</key>
-			<real>6.8091434151785712</real>
+			<real>2.8091434151785712</real>
 			<key>Bold Color</key>
 			<dict>
 				<key>Alpha Component</key>
@@ -2173,27 +2177,29 @@
 				<key>Alpha Component</key>
 				<real>1</real>
 				<key>Blue Component</key>
-				<real>0.95294117647058818</real>
+				<real>0.89986222982406616</real>
 				<key>Color Space</key>
-				<string>sRGB</string>
+				<string>P3</string>
 				<key>Green Component</key>
-				<real>0.92941176470588238</real>
+				<real>0.89986222982406616</real>
 				<key>Red Component</key>
-				<real>0.90196078431372551</real>
+				<real>0.89986222982406616</real>
 			</dict>
 			<key>Cursor Guide Color</key>
 			<dict>
 				<key>Alpha Component</key>
-				<real>1</real>
+				<real>0.1055145263671875</real>
 				<key>Blue Component</key>
-				<real>0.10000000000000001</real>
+				<real>0.71687895059585571</real>
 				<key>Color Space</key>
 				<string>P3</string>
 				<key>Green Component</key>
-				<real>0.10000000000000001</real>
+				<real>0.1886487603187561</real>
 				<key>Red Component</key>
-				<real>0.10000000000000001</real>
+				<real>0.61490935087203979</real>
 			</dict>
+			<key>Cursor Shadow</key>
+			<false/>
 			<key>Cursor Text Color</key>
 			<dict>
 				<key>Alpha Component</key>
@@ -2234,13 +2240,13 @@
 				<key>Alpha Component</key>
 				<real>1</real>
 				<key>Blue Component</key>
-				<real>0.95294117647058818</real>
+				<real>0.78985899686813354</real>
 				<key>Color Space</key>
-				<string>sRGB</string>
+				<string>P3</string>
 				<key>Green Component</key>
-				<real>0.92941176470588238</real>
+				<real>0.77292555570602417</real>
 				<key>Red Component</key>
-				<real>0.90196078431372551</real>
+				<real>0.75875669717788696</real>
 			</dict>
 			<key>Guid</key>
 			<string>C26FDFD7-6B23-4F69-BB44-A8FA2E8B01DF</string>
@@ -2300,13 +2306,13 @@
 			<key>Name</key>
 			<string>default</string>
 			<key>Non Ascii Font</key>
-			<string>Monoid-Regular 11</string>
+			<string>JetBrainsMonoNFM-Regular 13</string>
 			<key>Non-ASCII Anti Aliased</key>
 			<true/>
 			<key>Non-ASCII Ligatures</key>
 			<false/>
 			<key>Normal Font</key>
-			<string>Monaco 12</string>
+			<string>Monaco 13</string>
 			<key>Only The Default BG Color Uses Transparency</key>
 			<true/>
 			<key>Option Key Sends</key>
@@ -2367,7 +2373,7 @@
 			<key>Shortcut</key>
 			<string></string>
 			<key>Show Mark Indicators</key>
-			<true/>
+			<false/>
 			<key>Show Status Bar</key>
 			<false/>
 			<key>Show Timestamps</key>
@@ -2729,7 +2735,7 @@
 			<key>Thin Strokes</key>
 			<integer>4</integer>
 			<key>Transparency</key>
-			<real>0.099999999999999992</real>
+			<real>0.11972098214285713</real>
 			<key>Triggers</key>
 			<array>
 				<dict>
@@ -2774,7 +2780,7 @@
 			<key>Use Bright Bold</key>
 			<false/>
 			<key>Use Cursor Guide</key>
-			<true/>
+			<false/>
 			<key>Use Custom Tab Title</key>
 			<false/>
 			<key>Use Custom Window Title</key>
@@ -4951,9 +4957,9 @@
 	<key>TabsHaveCloseButton</key>
 	<false/>
 	<key>TerminalMargin</key>
-	<integer>0</integer>
+	<integer>2</integer>
 	<key>TerminalVMargin</key>
-	<integer>0</integer>
+	<integer>2</integer>
 	<key>ToolbeltTools</key>
 	<array>
 		<string>Notes</string>
@@ -4966,7 +4972,7 @@
 		<string>Snippets</string>
 	</array>
 	<key>UseBorder</key>
-	<false/>
+	<true/>
 	<key>VisualIndicatorForEsc</key>
 	<false/>
 	<key>WindowNumber</key>
@@ -4980,7 +4986,7 @@
 	<key>findRegex_iTerm</key>
 	<false/>
 	<key>kCPKSelectionViewPreferredModeKey</key>
-	<integer>7</integer>
+	<integer>6</integer>
 	<key>kCPKSelectionViewShowHSBTextFieldsKey</key>
 	<true/>
 	<key>kCPKUseSystemColorPicker</key>

@@ -1,8 +1,14 @@
+# config-file=~/bash/ghostty/config
 # on Ghostty's website, at https://ghostty.org/docs/config.
 
 # keybind = global:cmd+`=toggle_quick_terminal
 
 confirm-close-surface = false
+quit-after-last-window-closed = true
+working-directory = home
+tab-inherit-working-directory = true
+split-inherit-working-directory = true
+window-inherit-working-directory = false
 keybind = alt+backspace=text:\x17
 
 font-family = "JetBrains Mono Light"
@@ -10,6 +16,7 @@ font-family-bold = "JetBrains Mono"
 font-thicken = true
 font-size = 14
 background-opacity = 0.90
+macos-titlebar-style = tabs
 
 keybind = global:cmd+shift+escape=toggle_quick_terminal
 quick-terminal-animation-duration = 0
@@ -69,6 +76,7 @@ palette = 15=#ffffff
 
 # Cursor Dark theme colors
 background = #080808
+# background = #fff000
 foreground = #cccccc
 selection-background = #264f78
 selection-foreground = #ffffff
