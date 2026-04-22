@@ -19,6 +19,9 @@ alias subl.="/Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl ."
 alias ыгидю="subl ."
 alias ыгид="subl"
 alias tf="terraform"
+# alias port-kill="npx kill-port"
+port-kill() { lsof -ti:"$1" | xargs kill -9; }
+portkill() { lsof -ti:"$1" | xargs kill -9; }
 
 function k() {
   if command -v kubecolor &>/dev/null; then
@@ -29,6 +32,7 @@ function k() {
 }
 setup_kubectl_completion() {
   if command -v kubectl >/dev/null 2>&1 && command -v compdef &>/dev/null; then
+    source <(kubectl completion zsh)
     compdef k=kubectl
   fi
 }
