@@ -10,6 +10,15 @@ alias ab2="ab -n 1000 -c 100"
 alias ab3="ab -n 5000 -c 500"
 alias ab4="ab -n 10000 -c 1000"
 
+pwd() {
+  if [ $# -eq 0 ] || [ "${1#-}" != "$1" ]; then
+    builtin pwd "$@"
+  else
+    plog realpath "$@"
+    realpath "$@"
+  fi
+}
+
 alias ll='ls -alF'
 alias la='ls -A'
 alias l='ls -CF'
