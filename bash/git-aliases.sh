@@ -11,7 +11,9 @@ alias gclone="~/bash/bash/git/gclone.js"
 alias gitlab="~/bash/bash/git/gitlab.js"
 alias пшедфи="~/bash/bash/git/gitlab.js"
 alias gl="~/bash/bash/git/gitlab.js"
+alias пд="~/bash/bash/git/gitlab.js"
 alias gb="~/bash/bash/git/gitlab.js"
+alias пи="~/bash/bash/git/gitlab.js"
 
 alias sourcetree='open -a SourceTree'
 alias sourcetree.='open -a SourceTree `git rev-parse --show-toplevel`'
