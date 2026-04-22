@@ -53,6 +53,8 @@ format = "[$duration]($style) "
 [nodejs]
 format = "[$symbol$version]($style) "
 detect_extensions = []
+detect_files = ["package.json", ".node-version", ".nvmrc", ".mise.toml"]
+detect_folders = ["node_modules"]
 style = "green"
 
 [python]
