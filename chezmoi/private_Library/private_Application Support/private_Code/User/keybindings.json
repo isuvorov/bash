@@ -1,0 +1,341 @@
+// Place your key bindings in this file to override the defaults
+[
+  {
+    "key": "cmd+g",
+    "command": "workbench.action.gotoLine"
+  },
+  {
+    "key": "ctrl+g",
+    "command": "-workbench.action.gotoLine"
+  },
+  {
+    "key": "ctrl+cmd+p",
+    "command": "projectManager.listProjectsNewWindow"
+  },
+  {
+    "key": "cmd+shift+d",
+    "command": "editor.action.copyLinesDownAction"
+  },
+  {
+    "key": "cmd+]",
+    "command": "editor.action.insertSnippet",
+    "args": {
+      "snippet": " // eslint-disable-line"
+    },
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    // "key": "cmd+`",
+    // "key": "cmd+§",
+    "key": "cmd+[IntlBackslash]",
+    "command": "editor.action.codeAction",
+    "args": {
+      "kind": "source.fixAll",
+      "apply": "first"
+    },
+    "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "cmd+[IntlBackslash]",
+    "command": "runCommands",
+    "args": {
+      "commands": [
+        {
+          "command": "editor.action.formatDocument",
+        },
+        {
+          "command": "editor.action.codeAction",
+          "args": {
+            "kind": "source.fixAll",
+            // "apply": "first"
+          }
+        },
+        // "workbench.action.gotoLine"
+      ]
+    },
+    "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "cmd+shift+[IntlBackslash]",
+    "command": "runCommands",
+    "args": {
+      "commands": [
+        {
+          "command": "editor.action.codeAction",
+          "args": {
+            "kind": "source.fixAll",
+            "apply": "first"
+          }
+        },
+        // {
+        //   // хз в чем разница
+        //   "command": "eslint.applyAllFixes",
+        // },
+        // {
+        //   "command": "eslint.executeAutofix"
+        // },
+        // {
+        //   "command": "prettier.format"
+        // },
+        // {
+        //   "command": "biome.format"
+        // },
+        // "workbench.action.gotoLine"
+      ]
+    }
+  },
+  {
+    "key": "cmd+0",
+    "command": "workbench.action.zoomReset",
+    "when": "!editorTextFocus"
+  }
+]
+// // Place your key bindings in this file to override the defaults
+// [
+//   {
+//     "key": "cmd+g",
+//     "command": "workbench.action.gotoLine"
+//   },
+//   {
+//     "key": "ctrl+g",
+//     "command": "-workbench.action.gotoLine"
+//   },
+//   {
+//     "key": "ctrl+cmd+p",
+//     "command": "projectManager.listProjectsNewWindow"
+//   },
+//   {
+//     "key": "cmd+shift+d",
+//     "command": "editor.action.copyLinesDownAction"
+//   },
+//   {
+//     "key": "cmd+ъ",
+//     "command": "editor.action.insertSnippet",
+//     "args": {
+//       "name": "eslint-disable-line"
+//     }
+//   },
+//   {
+//     "key": "cmd+]",
+//     "command": "editor.action.insertSnippet",
+//     "args": {
+//       "name": "eslint-disable-line"
+//     }
+//   },
+//   {
+//     "key": "cmd+ъ",
+//     "command": "editor.action.insertSnippet",
+//     "args": {
+//       "name": "eslint-disable-line"
+//     }
+//   },
+//   {
+//     "key": "cmd+]",
+//     "command": "editor.action.insertSnippet",
+//     "args": {
+//       "name": "eslint-disable-line"
+//     },
+//     "when": "editorTextFocus"
+//   },
+//   {
+//     "command": "editor.action.insertSnippet",
+//     "args": {
+//       "name": "eslint-disable-line"
+//     },
+//     "when": "editorTextFocus"
+//   },
+//   {
+//     "key": "ctrl+g",
+//     "command": "-workbench.action.gotoLine"
+//   },
+//   {
+//     "key": "ctrl+g",
+//     "command": "-workbench.action.gotoLine"
+//   },
+//   {
+//     // "key": "cmd+`",
+//     // "key": "cmd+§",
+//     "key": "cmd+[IntlBackslash]",
+//     "command": "editor.action.codeAction",
+//     "args": {
+//       "kind": "source.fixAll",
+//       "apply": "first"
+//     },
+//     "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"
+//   },
+//   {
+//     "key": "cmd+[IntlBackslash]",
+//     "command": "runCommands",
+//     "args": {
+//       "commands": [
+//         {
+//           "command": "editor.action.formatDocument",
+//         },
+//         {
+//           "command": "editor.action.codeAction",
+//           "args": {
+//             "kind": "source.fixAll",
+//             "apply": "first"
+//           }
+//         },
+//         "workbench.action.gotoLine"
+//       ]
+//     },
+//     "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"
+//   },
+//   {
+//     "key": "cmd+shift+[IntlBackslash]",
+//     "command": "runCommands",
+//     "args": {
+//       "commands": [
+//         {
+//           "command": "editor.action.formatDocument",
+//         },
+//         {
+//           "command": "editor.action.codeAction",
+//           "args": {
+//             "kind": "source.fixAll",
+//             "apply": "first"
+//           }
+//         },
+//         {
+//           "command": "editor.action.formatDocument"
+//         },
+//         {
+//           // хз в чем разница
+//           "command": "eslint.applyAllFixes",
+//         },
+//         {
+//           "command": "eslint.executeAutofix"
+//         },
+//         {
+//           "command": "prettier.format"
+//         },
+//         {
+//           "command": "biome.format"
+//         },
+//         "workbench.action.gotoLine"
+//       ]
+//     }
+//   }
+// ]
+// // // Place your key bindings in this file to override the defaults
+// // [
+// //   //     {
+// //   //         "key": "cmd+`",
+// //   //         "command": "eslint.applyAllFixes",
+// //   //         "when": "editorTextFocus"
+// //   //     },  {
+// //   //         "key": "cmd+§",
+// //   //         "command": "eslint.applyAllFixes",
+// //   //         "when": "editorTextFocus"
+// //   //     },
+// //   {
+// //     "key": "cmd+g",
+// //     "command": "workbench.action.gotoLine"
+// //   },
+// //   {
+// //     "key": "ctrl+g",
+// //     "command": "-workbench.action.gotoLine"
+// //   },
+// //   //     {
+// //   //         "key": "cmd+[IntlBackslash]",
+// //   //         "command": "eslint.executeAutofix"
+// //   //     },
+// //   //     {
+// //   //         "key": "cmd+§",
+// //   //         "command": "eslint.executeAutofix"
+// //   //     },
+// //   {
+// //     "key": "ctrl+cmd+p",
+// //     "command": "projectManager.listProjectsNewWindow"
+// //   },
+// //   {
+// //     "key": "cmd+shift+d",
+// //     "command": "editor.action.copyLinesDownAction"
+// //   },
+// //   //         {
+// //   //             "key": "cmd+ъ",
+// //   //             "command": "editor.action.insertSnippet",
+// //   //             "args": {
+// //   //         "name": "eslint-disable-line"
+// //   //         }
+// //   //     },
+// //   //     {
+// //   //         "key": "cmd+]",
+// //   //         "command": "editor.action.insertSnippet",
+// //   //         "args": {
+// //   //         "name": "eslint-disable-line"
+// //   //         }
+// //   //     },
+// //   //     {
+// //   //         "key": "cmd+ъ",
+// //   //         "command": "editor.action.insertSnippet",
+// //   //         "args": {
+// //   //         "name": "eslint-disable-line"
+// //   //         }
+// //   //     },
+// //   //     {
+// //   //     "key": "cmd+]",
+// //   //     "command": "editor.action.insertSnippet",
+// //   //     "args": {
+// //   //       "name": "eslint-disable-line"
+// //   //     },
+// //   //     "when": "editorTextFocus"
+// //   //   },
+// //   //   {
+// //   //     "command": "editor.action.insertSnippet",
+// //   //     "args": {
+// //   //       "name": "eslint-disable-line"
+// //   //     },
+// //   //     "when": "editorTextFocus"
+// //   //   },
+// //   //   {
+// //   //     "key": "cmd+0",
+// //   //         // "command": "eslint.applyAllFixes",
+// //   //         "command": "eslint.executeAutofix",
+// //   //         "when": "editorTextFocus"
+// //   //     },
+// //   //     {
+// //   //         "key": "ctrl+g",
+// //   //         "command": "-workbench.action.gotoLine"
+// //   //     },
+// //   //     {
+// //   //         "key": "ctrl+g",
+// //   //         "command": "-workbench.action.gotoLine"
+// //   //     },
+// //   {
+// //     "key": "cmd+g",
+// //     "command": "workbench.action.gotoLine"
+// //   },
+// //   {
+// //     "key": "cmd+[IntlBackslash]",
+// //     // "command": "editor.action.formatDocument",
+// //     // "args": { "force": true },
+// //     // "command": "eslint.executeAutofix",
+// //     "command": "runCommands",
+// //     "args": {
+// //       "commands": [
+// //         "editor.action.formatDocument",
+// //         "eslint.executeAutofix"
+// //         // "prettier.format",
+// //         // "biome.format"
+// //       ]
+// //     }
+// //   },
+// //   {
+// //     "key": "cmd+shift+[IntlBackslash]",
+// //     // "command": "editor.action.formatDocument",
+// //     // "args": { "force": true },
+// //     // "command": "eslint.executeAutofix",
+// //     "command": "runCommands",
+// //     "args": {
+// //       "commands": [
+// //         "editor.action.formatDocument",
+// //         "eslint.executeAutofix",
+// //         "prettier.format",
+// //         "biome.format"
+// //       ]
+// //     }
+// //   }
+// // ]

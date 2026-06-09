@@ -1,0 +1,112 @@
+# # VSCode-расширения — источник правды (по одному id на строку).
+# # Сгруппировано по типам; '#'-комментарии и пустые строки установщик игнорирует.
+# # Пометка «дубль X» — функцию перекрывает X, можно держать одно из двух.
+
+# # ── AI / ассистенты ──
+# - anthropic.claude-code  # Claude Code — агент Anthropic прямо в редакторе
+# - openai.chatgpt         # ChatGPT в боковой панели
+
+# # ── Языки программирования ──
+# - golang.go                     # Go: язык, тесты, отладка, gopls
+# - fwcd.kotlin                   # Kotlin: language server и автодополнение
+# - mathiasfrohlich.kotlin        # Kotlin: подсветка синтаксиса (lite-дубль fwcd.kotlin)
+# - swiftlang.swift-vscode        # Swift: официальная поддержка от swift.org
+# - julialang.language-julia      # Julia: поддержка языка
+# - dart-code.dart-code           # Dart: язык (база для Flutter)
+# - dart-code.flutter             # Flutter: SDK, запуск, devtools
+# - ms-python.python              # Python: ядро — запуск, линт, отладка
+# - ms-python.vscode-pylance      # Python: language server Pylance (типы, автокомплит)
+# - ms-python.debugpy             # Python: отладчик debugpy
+# - ms-python.vscode-python-envs  # Python: управление venv/окружениями
+
+# # ── Web / Frontend ──
+# - svelte.svelte-vscode                        # Svelte: официальное расширение (язык, IntelliSense)
+# - 1yib.svelte-bundle                          # Svelte: набор сопутствующих расширений
+# - ardenivanov.svelte-intellisense             # Svelte: IntelliSense (дубль svelte.svelte-vscode)
+# - fivethree.vscode-svelte-snippets            # Svelte: сниппеты (дубль svelte.svelte-vscode)
+# - astro-build.astro-vscode                    # Astro: поддержка фреймворка
+# - nrwl.angular-console                        # Nx/Angular: UI для команд и генераторов
+# - styled-components.vscode-styled-components  # CSS-in-JS: подсветка styled-components
+# - eseom.nunjucks-template                     # Nunjucks: шаблоны
+# - christian-kohler.npm-intellisense           # Автоимпорт npm-модулей в import/require
+# - wix.vscode-import-cost                      # Показывает вес импортируемых пакетов
+# - yoavbls.pretty-ts-errors                    # Читаемые ошибки TypeScript
+
+# # ── Линтеры / форматтеры ──
+# - biomejs.biome                 # Biome: линтер + форматтер (альтернатива ESLint+Prettier)
+# - dbaeumer.vscode-eslint        # ESLint: линтинг JS/TS
+# - esbenp.prettier-vscode        # Prettier: форматирование кода
+# - aeschli.vscode-css-formatter  # CSS: форматтер (дубль prettier)
+# - clemenspeters.format-json     # JSON: форматтер (дубль prettier/встроенного)
+
+# # ── Тестирование / отладка ──
+# - firsttris.vscode-jest-runner      # Jest: запуск/отладка отдельных тестов
+# - llvm-vs-code-extensions.lldb-dap  # LLDB: отладчик (C/C++/Rust/Swift)
+
+# # ── Git ──
+# - eamodio.gitlens          # GitLens: blame, история, авторство по строкам
+# - mhutchie.git-graph       # Git Graph: визуализация дерева коммитов
+# - donjayamanne.githistory  # Git History: история файла/строки
+# - waderyan.gitblame        # Git Blame в статус-баре (дубль gitlens)
+
+# # ── Docker / Kubernetes / DevOps ──
+# - docker.docker                                # Docker: официальное расширение (Dockerfile, образы)
+# - ms-azuretools.vscode-docker                  # Docker: старое расширение (заменено docker.docker + vscode-containers)
+# - ms-azuretools.vscode-containers              # Управление контейнерами и образами
+# - henriiik.docker-linter                       # Docker: линтер Dockerfile (заброшен)
+# - ms-kubernetes-tools.vscode-kubernetes-tools  # Kubernetes: кластеры, манифесты, helm
+# - hashicorp.terraform                          # Terraform: официальная поддержка HCL
+# - 4ops.terraform                               # Terraform: сторонняя поддержка (дубль hashicorp.terraform)
+# - github.vscode-github-actions                 # GitHub Actions: редактирование workflow
+
+# # ── Удалённая разработка / коллаборация ──
+# - ms-vscode-remote.remote-ssh         # Remote-SSH: работа на удалённой машине
+# - ms-vscode-remote.remote-ssh-edit    # Remote-SSH: правка ~/.ssh/config
+# - ms-vscode-remote.remote-containers  # Dev Containers: разработка внутри контейнера
+# - ms-vscode.remote-explorer           # Панель управления удалёнными подключениями
+# - ms-vscode.remote-server             # Бэкенд для удалённых/туннельных сессий
+# - ms-vsliveshare.vsliveshare          # Live Share: совместное редактирование в реальном времени
+
+# # ── Базы данных / данные ──
+# - alexcvzz.vscode-sqlite       # SQLite: просмотр и запросы к базе
+# - adpyke.vscode-sql-formatter  # Форматирование SQL
+# - mechatroner.rainbow-csv      # Подсветка колонок CSV/TSV
+# - quicktype.quicktype          # Генерация типов/моделей из JSON
+
+# # ── Конфиги / форматы ──
+# - redhat.vscode-yaml                # YAML: схемы, валидация, автокомплит
+# - tamasfe.even-better-toml          # TOML: подсветка и валидация
+# - mikestead.dotenv                  # .env: подсветка переменных окружения
+# - ahmadalli.vscode-nginx-conf       # nginx: подсветка конфигов
+# - sammcleod.ghostty-config-syntax   # Ghostty: подсветка конфига терминала
+# - devmike.mikrotik-routeros-script  # MikroTik RouterOS: подсветка скриптов
+
+# # ── Markdown / документация ──
+# - davidanson.vscode-markdownlint       # Markdown: линтинг и стиль
+# - shd101wyy.markdown-preview-enhanced  # Markdown: расширенный предпросмотр, экспорт
+
+# # ── Редактор / продуктивность ──
+# - aaron-bond.better-comments             # Цветные категории комментариев (TODO, !, ?)
+# - jgclark.vscode-todo-highlight          # Подсветка TODO/FIXME в коде
+# - wayou.vscode-todo-highlight            # Подсветка TODO/FIXME (дубль jgclark.vscode-todo-highlight)
+# - usernamehw.errorlens                   # Ошибки/предупреждения прямо в строке
+# - streetsidesoftware.code-spell-checker  # Проверка орфографии в коде
+# - christian-kohler.path-intellisense     # Автодополнение путей к файлам
+# - sleistner.vscode-fileutils             # Операции с файлами (move/rename/duplicate)
+# - ryu1kn.partial-diff                    # Сравнение выделенных фрагментов
+# - wmaurer.change-case                    # Смена регистра (camel/snake/kebab…)
+# - alefragnani.project-manager            # Быстрое переключение между проектами
+# - adpyke.codesnap                        # Красивые скриншоты кода
+
+# # ── Внешний вид (темы / иконки / UI) ──
+# - marcoms.oceanic-plus            # Цветовая тема Oceanic Plus
+# - vscode-icons-team.vscode-icons  # Иконки файлов (vscode-icons)
+# - miguelsolorio.fluent-icons      # Иконки файлов (Fluent) — альтернатива vscode-icons
+# - blipn.terminal-icon             # Иконки для встроенного терминала
+# - stuart.unique-window-colors     # Уникальный цвет окна на проект
+# - gruntfuggly.activitusbar        # Кнопки панели активности в статус-баре
+
+# # ── Утилиты ──
+# - ftonato.password-generator  # Генератор паролей
+# - tyriar.luna-paint           # Редактор изображений в редакторе
+# - vscode-ext.sync-rsync       # Синхронизация папок через rsync

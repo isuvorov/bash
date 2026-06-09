@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Ставит VSCode-расширения из vscode-extensions.txt.
+# Источник правды — data/vscode-extensions.yaml (YAML-список «- id  # коммент»).
+# run_onchange_ → chezmoi пересоберёт скрипт и перезапустит его, когда список
+# (вшит ниже через include) изменится. Ставятся только недостающие.
+set -euo pipefail
+
+if ! command -v code >/dev/null 2>&1; then
+  echo "vscode: 'code' CLI не найден в PATH — пропускаю установку расширений"
+  exit 0
+fi
+
+want=$(cat <<'EOF'
+{{ include "data/vscode-extensions.yaml" -}}
+EOF
+)
+
+have=$(code --list-extensions)
+
+echo "$want" | while IFS= read -r line; do
+  ext="${line%%#*}"            # отрезать inline-комментарий (# ...)
+  ext="${ext//[[:space:]]/}"   # убрать пробелы (id их не содержит)
+  ext="${ext#-}"               # срезать маркер YAML-списка "- "
+  [ -z "$ext" ] && continue    # пустые строки и строки-комментарии пропускаем
+  if grep -qix "$ext" <<<"$have"; then
+    continue
+  fi
+  echo "vscode: устанавливаю $ext"
+  code --install-extension "$ext" --force
+done
+
+echo "vscode: расширения синхронизированы"

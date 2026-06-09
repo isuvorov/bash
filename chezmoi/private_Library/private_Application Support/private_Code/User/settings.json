@@ -1,0 +1,187 @@
+{
+    /** NOTE: DESIGN **/
+    "terminal.integrated.fontFamily": "Monoid Regular, Monoid, Roboto Mono for Powerline",
+    "workbench.colorTheme": "Oceanic Plus",
+    "workbench.productIconTheme": "fluent-icons",
+    "workbench.iconTheme": "vscode-icons",
+    "workbench.colorCustomizations": {
+        "editorIndentGuide.activeBackground1": "#506069",
+        "editorIndentGuide.background1": "#3D4C55",
+        "activityBar.background": "#0d1519",
+        "activityBarBadge.background": "#0d1519",
+        "statusBar.background": "#0d1519",
+        "activityBarBadge.foreground": "#babbbc"
+    },
+    "workbench.sideBar.location": "left",
+    // "workbench.activityBar.visible": false,
+
+    // и так всё ясно
+    // "window.title": "${rootName}", 
+    // Финт чтобы уменьшить панель слева
+    "window.zoomLevel": -1,
+    "editor.fontSize": 14,
+    "chat.fontSize": 15,
+    // не красить скобки в разные цвета
+    "editor.bracketPairColorization.enabled": false,
+    // чтобы не страдать во время старта
+    "window.restoreWindows": "one",
+    // "workbench.startupEditor": "newUntitledFile", // Чтобы сразу можно было начать писать
+    // экономь секунду
+    "files.autoSave": "onFocusChange",
+    "git.autofetch": true,
+    // Мульти курсор как в саблайме
+    "editor.multiCursorModifier": "ctrlCmd",
+    // Не умничай / не задавай лишних вопросов / не следи
+    "editor.formatOnPaste": false,
+    "explorer.confirmDragAndDrop": false,
+    "explorer.confirmDelete": false,
+    "telemetry.telemetryLevel": "off",
+    // "vsicons.dontShowNewVersionMessage": true,
+    // Что-бы что-то там не мелькало
+    // "editor.quickSuggestionsDelay": 0,
+    // Extentions
+    "projectManager.projectsLocation": "$home/projects",
+    "projectManager.removeCurrentProjectFromList": false,
+    // Experiments
+    "search.mode": "newEditor",
+    // "workbench.startupEditor": "none",
+    "git.confirmSync": false,
+    // Julia
+    "terminal.integrated.commandsToSkipShell": [
+        "language-julia.interrupt"
+    ],
+    "julia.symbolCacheDownload": true,
+    "julia.enableTelemetry": false,
+    /** Copilot **/
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": true,
+        "markdown": true,
+        "scminput": true
+    },
+    "chat.tools.terminal.autoApprove": {
+        "./gradlew": true,
+        "./apps/stats-nexus/scripts/json-to-csv.sh": true,
+        "npm run start:trascribe": true,
+        "pnpm": true,
+        "npm run test:lint": true
+    },
+    // хз зачем это нужно
+    "github.copilot.nextEditSuggestions.enabled": true,
+    // Accosiations
+    "files.associations": {
+        ".env.cjs": "javascript",
+        ".env.js": "javascript",
+        ".env.config.cjs": "javascript",
+        ".env.config.js": "javascript"
+    },
+    "todohighlight.keywords": [
+        {
+            "text": "NOTE:",
+            "color": "#ffffff",
+            "backgroundColor": "#E2778F",
+            "overviewRulerColor": "#E2778F",
+            "isWholeLine": false
+        },
+        {
+            "text": "eslint-disable-next-line",
+            "color": "#ffffff",
+            "backgroundColor": "orange",
+            "overviewRulerColor": "grey",
+            "isWholeLine": false
+        },
+        {
+            "text": "@ts-ignore",
+            "color": "#ffffff",
+            "backgroundColor": "orange",
+            "overviewRulerColor": "grey",
+            "isWholeLine": false
+        },
+        {
+            "text": "eslint-disable",
+            "color": "#ffffff",
+            "backgroundColor": "orange",
+            "overviewRulerColor": "grey",
+            "isWholeLine": false
+        },
+        {
+            "text": "prettier-ignore",
+            "color": "#ffffff",
+            "backgroundColor": "orange",
+            "overviewRulerColor": "grey",
+            "isWholeLine": false
+        },
+        {
+            "text": "biome-ignore",
+            "color": "#ffffff",
+            "backgroundColor": "orange",
+            "overviewRulerColor": "grey",
+            "isWholeLine": false
+        },
+    ],
+    // ---------------- ХЗ ---------------- 
+    // "javascript.validate.enable": false,
+    // "editor.tabSize": 2,
+    // "typescript.validate.enable": false,
+    // "javascript.updateImportsOnFileMove.enabled": "never",
+    // "workbench.editor.decorations.badges": true,
+    // "workbench.editor.enablePreviewFromCodeNavigation": true,
+    // "editor.acceptSuggestionOnCommitCharacter": false,
+    // "projects.statusbarCommand": "projects.openNewWindow",
+    // "typescript.format.enable": false,
+    // "editor.fontFamily": " Monoid Regular, Menlo, Monaco, 'Courier New', monospace"
+    // "markdown-preview-enhanced.liveUpdate": false,
+    // "markdown-preview-enhanced.previewTheme": "github-light.css",
+    // "markdown-preview-enhanced.printBackground": false,
+    // "markdown-preview-enhanced.frontMatterRenderingOption": "none",
+    // "markdown-preview-enhanced.revealjsTheme": "serif.css",
+    // "markdown-preview-enhanced.mermaidTheme": "forest",
+    // CSpell
+    // "cSpell.enabled": false,
+    /** ================= Автогенерируемые настройки расширений ================== **/
+    "docker.extension.enableComposeLanguageServer": false,
+    "[dockercompose]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 2,
+        "editor.autoIndent": "advanced",
+        "editor.quickSuggestions": {
+            "other": true,
+            "comments": false,
+            "strings": true
+        },
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "editor.minimap.enabled": false,
+    "claudeCode.preferredLocation": "panel",
+    "explorer.confirmPasteNative": false,
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "vsicons.dontShowNewVersionMessage": true,
+    "claudeCode.selectedModel": "opus",
+    "chat.mcp.gallery.enabled": true,
+    "json.schemaDownload.trustedDomains": {
+        "https://schemastore.azurewebsites.net/": true,
+        "https://raw.githubusercontent.com/": true,
+        "https://www.schemastore.org/": true,
+        "https://json.schemastore.org/": true,
+        "https://json-schema.org/": true,
+        "https://biomejs.dev": true
+    },
+    "chat.viewSessions.orientation": "stacked",
+    // "terminal.integrated.showToolbar": true,
+    // "[typescript]": {
+    //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+    // },
+    // "[jsonc]": {
+    //     "editor.defaultFormatter": "vscode.json-language-features"
+    // },
+    // "[json]": {
+    //     "editor.defaultFormatter": "vscode.json-language-features"
+    // },
+}
