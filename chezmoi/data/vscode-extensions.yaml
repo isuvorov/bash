@@ -95,12 +95,12 @@
 # - sleistner.vscode-fileutils             # Операции с файлами (move/rename/duplicate)
 # - ryu1kn.partial-diff                    # Сравнение выделенных фрагментов
 # - wmaurer.change-case                    # Смена регистра (camel/snake/kebab…)
-# - alefragnani.project-manager            # Быстрое переключение между проектами
+- alefragnani.project-manager            # Быстрое переключение между проектами
 # - adpyke.codesnap                        # Красивые скриншоты кода
 
 # # ── Внешний вид (темы / иконки / UI) ──
-# - marcoms.oceanic-plus            # Цветовая тема Oceanic Plus
-# - vscode-icons-team.vscode-icons  # Иконки файлов (vscode-icons)
+- marcoms.oceanic-plus            # Цветовая тема Oceanic Plus
+- vscode-icons-team.vscode-icons  # Иконки файлов (vscode-icons)
 # - miguelsolorio.fluent-icons      # Иконки файлов (Fluent) — альтернатива vscode-icons
 # - blipn.terminal-icon             # Иконки для встроенного терминала
 # - stuart.unique-window-colors     # Уникальный цвет окна на проект

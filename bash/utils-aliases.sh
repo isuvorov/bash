@@ -19,6 +19,16 @@ pwd() {
   fi
 }
 
+passgen() {
+  if ! command -v pwgen >/dev/null 2>&1; then
+    echo "❌ pwgen not found. Install with: brew install pwgen" >&2
+    return 1
+  fi
+  local length="${1:-20}"
+  local count="${2:-1}"
+  pwgen -snc "$length" "$count"
+}
+
 alias ll='ls -alF'
 alias la='ls -A'
 alias l='ls -CF'

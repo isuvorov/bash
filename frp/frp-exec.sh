@@ -17,6 +17,7 @@ while [[ "$#" -gt 0 ]]; do
     --domain) FRP_DOMAIN="$2"; shift ;;
     --subdomain) FRP_SUBDOMAIN="$2"; shift ;;
     --port) LOCAL_PORT="$2"; shift ;;
+    --host) LOCAL_IP="$2"; shift ;;
     --protocol) FRP_PROTOCOL="$2"; shift ;;
     *)
       echo "Unknown parameter: $1"
@@ -30,6 +31,7 @@ done
 FRP_SERVER_PORT="${FRP_SERVER_PORT:-$FRP_SERVER_PORT_DEFAULT}"
 FRP_PROTOCOL="${FRP_PROTOCOL:-$FRP_PROTOCOL_DEFAULT}"
 LOCAL_PORT="${LOCAL_PORT:-3000}"
+LOCAL_IP="${LOCAL_IP:-127.0.0.1}"
 
 # ===== VALIDATION =====
 if [[ -z "$FRP_SERVER_ADDR" ]]; then
@@ -78,6 +80,7 @@ if [[ "$VERBOSE" == true ]]; then
   echo ""
   echo "===== Configuration ====="
   echo "Server:     $FRP_SERVER_ADDR:$FRP_SERVER_PORT"
+  echo "Local host: $LOCAL_IP"
   echo "Local port: $LOCAL_PORT"
   echo "Protocol:   $FRP_PROTOCOL"
   [[ -n "$FRP_DOMAIN" ]] && echo "Domain:     $FRP_DOMAIN"
@@ -101,6 +104,7 @@ auth.token = "$FRP_TOKEN"
 [[proxies]]
 name = "dynamic-$(date +%s)"
 type = "http"
+localIP = "$LOCAL_IP"
 localPort = $LOCAL_PORT
 $DOMAIN_CONFIG
 EOF

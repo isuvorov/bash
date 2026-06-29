@@ -3,10 +3,13 @@
 ## SSH UTF-8
 export LANG=en_US.UTF-8
 
-## NPM AD-BLOCK 
+## NPM AD-BLOCK
 export OPEN_SOURCE_CONTRIBUTOR=true
 export DISABLE_OPENCOLLECTIVE=true
 export OPENCOLLECTIVE_HIDE=true
+
+## Homebrew
+export HOMEBREW_NO_ASK=1
 
 ## Claude Code
 
@@ -29,14 +32,15 @@ _____DIR="$(dirname "${BASH_SOURCE[0]:-$0}")"
 . "$_____DIR/bash/git-aliases.sh"
 . "$_____DIR/bash/utils-aliases.sh"
 . "$_____DIR/bash/ru-aliases.sh"
+. "$_____DIR/bash/port-kill.sh"
 
 . "$_____DIR/claude/claude.sh"
 . "$_____DIR/n/n.sh"
 . "$_____DIR/obsidian/obsidian.sh"
-. "$_____DIR/things3/things3.sh"
 . "$_____DIR/projectmanager/projectmanager.sh"
 . "$_____DIR/transcribe/transcribe.sh"
 . "$_____DIR/crons/crons.sh"
 . "$_____DIR/frp/frp.sh"
+. "$HOME/.config/clabox/scripts/index.sh"
 [ -f "$_____DIR/local-aliases.sh" ] && . "$_____DIR/local-aliases.sh"
 

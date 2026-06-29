@@ -19,10 +19,6 @@ alias subl.="/Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl ."
 alias ыгидю="subl ."
 alias ыгид="subl"
 alias tf="terraform"
-# alias port-kill="npx kill-port"
-port-kill() { lsof -ti:"$1" | xargs kill -9; }
-portkill() { lsof -ti:"$1" | xargs kill -9; }
-
 function k() {
   if command -v kubecolor &>/dev/null; then
     kubecolor "$@"
